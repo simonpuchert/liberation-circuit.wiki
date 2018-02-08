@@ -3,7 +3,7 @@
 Cores come in lots of different shapes with more or less power, cost, integrity (a.k.a. hitpoints). More expensive cores and those with higher component-power-to-core-power ratio are better suited for big processes as the extra cost from the components will be less (relative to the core) and yield more gains. It is (theoretically) possible to build arbitrarily strong processes, thus the main goal of your designs should be achieving good performance _and_ low cost.
 
 ## Mobile cores
-Mobile cores are, well, used in mobile processes. Since this is the only practical way of getting anywhere (and also, offense), these will be the backbone of your "fleet".
+Mobile cores are, well, used in mobile processes. Since this is the only practical way of getting anywhere (and also, offense), these will be the backbone of your "fleet". Keep in mind that the design of maps in Liberation Circuit means that static defenses are at an intrinsic disadvantage because there are no natural chokepoints.
 
 ## Static cores
 Static cores are much stronger and much cheaper than mobile cores, but immobile. For the most part, you'll want to use them in fortified bases to guard (and harvest from) data wells. Try not to overdo this though as you'll spread your forces too thin and can't do anything about it as they can't move.
